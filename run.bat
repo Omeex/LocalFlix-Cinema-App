@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --icon=app_icon.ico netflix_ultimate_v9.py
